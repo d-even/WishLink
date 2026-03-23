@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install:*)",
+      "Bash(ls d:/HackNova/frontend/*.*)",
+      "mcp__claude_ai_Canva__get-design-content"
+    ]
+  }
+}
